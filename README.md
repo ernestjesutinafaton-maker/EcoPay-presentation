@@ -25,7 +25,7 @@ Essai gratuit de **15 jours**, sans engagement.
 - **Grille de frais** par classe, avec des tranches, des échéances et des réductions (fratrie, bourses…).
 - **Vos modes de paiement** : numéros Mobile Money MTN, Moov et Celtiis de l'école, paiement en espèces (lieu, horaires), virement.
 - **Paiement au guichet** avec reçu PDF numéroté.
-- **Paiement en ligne par Mobile Money** via FedaPay. L'argent arrive directement sur le compte de l'école.
+- **Paiement en ligne par Mobile Money** avec le compte **FedaPay ou CinetPay** de l'école, au choix (l'application conseille le service qui accepte le plus d'opérateurs dans le pays). L'argent arrive directement sur le compte de l'école.
 - **Messages aux parents par email ou WhatsApp** : modèles prêts (lien de paiement, Mobile Money, espèces, reçu), modifiables avant l'envoi ; relance WhatsApp de plusieurs parents à la suite ; historique de toutes les relances.
 - **Rappels automatiques** aux parents avant et après chaque échéance, avec le lien de paiement.
 - **Relevés et justificatifs** : relevé de paiements en PDF et documents envoyés au parent par la messagerie ou par email.
@@ -54,7 +54,8 @@ Essai gratuit de **15 jours**, sans engagement.
 ### Sécurité et confidentialité
 - Chaque école est strictement isolée des autres, avec un contrôle au niveau de la base de données.
 - Les clés de paiement des écoles sont chiffrées.
-- Les paiements en ligne ne sont confirmés qu'après une notification signée de FedaPay.
+- Un paiement en ligne n'est confirmé qu'après vérification du statut et du montant auprès du service de paiement, et un même paiement ne peut jamais être compté deux fois.
+- Les paiements ne sont jamais supprimés : une annulation garde le motif et son auteur.
 - Données hébergées en Europe, avec une politique de confidentialité disponible sur le site.
 
 ## Pays
